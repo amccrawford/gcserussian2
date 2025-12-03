@@ -1,0 +1,42 @@
+{
+  "themes": [
+    {
+      "name": "Identity and culture",
+      "subtopics": [
+        "Who am I?: relationships; when I was younger; what my friends and family are like; what makes a good friend; interests; socialising with friends and family; role models",
+        "Daily life: customs and everyday life; food and drink; shopping; social media and technology (use of, advantages and disadvantages)",
+        "Cultural life: celebrations and festivals; reading; music; sport; film and television"
+      ]
+    },
+    {
+      "name": "Local area, holiday and travel",
+      "subtopics": [
+        "Holidays: preferences; experiences; destinations",
+        "Travel and tourist transactions: travel and accommodation; asking for help and dealing with problems; directions; eating out; shopping",
+        "Town, region and country: weather; places to see; things to do"
+      ]
+    },
+    {
+      "name": "School",
+      "subtopics": [
+        "What school is like: school types; school day; subjects; rules and pressures; celebrating success",
+        "School activities: school trips; events; exchanges"
+      ]
+    },
+    {
+      "name": "Future aspirations, study and work",
+      "subtopics": [
+        "Using languages beyond the classroom: forming relationships; travel; employment",
+        "Ambitions: further study; volunteering; training",
+        "Work: jobs; careers; professions"
+      ]
+    },
+    {
+      "name": "International and global dimension",
+      "subtopics": [
+        "Bringing the world together: sports events; music events; campaigns and good causes",
+        "Environmental issues: being 'green'; access to natural resources"
+      ]
+    }
+  ]
+}

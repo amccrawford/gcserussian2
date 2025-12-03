@@ -1,0 +1,63 @@
+You are an experience software programme manager
+
+I would like to create an App to help a student practice her GCSE Russian oral skills.  It will replicate the experience of the Picture based task from Pearson Edexcel higher tier.
+
+The steps would be:
+1. Select at random a topic (and subtopic) from the official list (stored in data\themes.json)
+2. Using Gemini 2.5 Flash, generate:
+   - a detailed image description suitable for an image generation model to generate a suitable picture for the task
+   - 3-4 potential additional questions (in Russian) 
+     - based on the image (beyond the initial question to describe the photograph) 
+	 - using the vocabulary from data\vocab.json (the topic.json identifies appropriate vocab categories)
+	 - example questions to understand the style and level of difficulty  are provided in data\example_questions.txt
+3. Using Gemini 2.5 flash image, generate an image (1024x1024) based on the description
+4. Display the image and a few relevant 3-4 word phrases (based on the additional questions) to help the student prepare answers. 
+5. Picture description
+   - Prompt the student to describe the picture 
+   - record the student's description
+   - run the analyser (see below) (using "Опиши эту фотографию" as the question)
+   - show:
+     - transcription of student's response
+	 - translation of student's response
+	 - score
+	 - feedback
+6. For each of the additional questions
+   - play an audio file of the question (using a randomly chosen voice) using gemini-2.5-pro-preview-tts
+   - allow student to reveal the russian text version of question if they need help 
+   - record the student's answer
+   - run the analyser 
+   - show:
+     - text of original question
+	 - translation of original question
+     - transcription of student's response
+	 - translation of student's response
+	 - score
+	 - feedback
+7. Store all of the text elements for subsequent review by the student
+	 
+Analyser
+- inputs 
+  - image generation prompt
+  - question in Russian
+  - recording of student's response
+
+- using Gemini 2.5 Flash: analyse the student's description as an expert GCSE Russian examiner
+
+- outputs
+  - translation of original question into English
+  - transcription of the student's audio response exactly as spoken in Russian (if it is not spoken in Russian, transcribe it in the language spoken)
+  - translation of the student's response into English
+  - a score out of 10 based on GCSE speaking criteria (Communication, Accuracy, Pronunciation).
+  - "feedback": A concise paragraph giving constructive feedback. Mention what was good and what could be improved (grammar, vocabulary, pronunciation).
+        
+Design
+- environment managed with uv
+- lightweight web based system (eg Streamlit)
+- clean design
+- clear journey for the student
+
+
+Create a phased workplan in Markdown to create this app, such that I can give it to software engineers phase by phase, with testing along the way
+
+	 
+   

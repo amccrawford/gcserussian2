@@ -1,0 +1,227 @@
+[
+    {
+        "theme": "Theme 1: Identity and culture",
+        "topics": [
+            {
+                "name": "Who am I?",
+                "subtopics": [
+                    "relationships",
+                    "when I was younger",
+                    "what my friends and family are like",
+                    "what makes a good friend",
+                    "interests",
+                    "socialising with friends and family",
+                    "role models"
+                ],
+                "vocab_categories": [
+                    "Identity and culture: what my friends and family are like - Words on relations, relationships, personal and physical characteristics",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Time expressions"
+                ]
+            },
+            {
+                "name": "Daily life: customs and everyday life",
+                "subtopics": [
+                    "food and drink",
+                    "shopping",
+                    "social media and technology (use of, advantages and disadvantages)"
+                ],
+                "vocab_categories": [
+                    "Identity and culture: daily life, food and drink, including eating out",
+                    "Identity and culture: using social media",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Time expressions",
+                    "Some useful connecting words"
+                ]
+            },
+            {
+                "name": "Cultural life: celebrations and festivals",
+                "subtopics": [
+                    "reading",
+                    "music",
+                    "sport",
+                    "film and television"
+                ],
+                "vocab_categories": [
+                    "Identity and culture: cultural life",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Time expressions",
+                    "Months and seasons of the year",
+                    "Days of the week"
+                ]
+            }
+        ]
+    },
+    {
+        "theme": "Theme 2: Local area, holiday and travel",
+        "topics": [
+            {
+                "name": "Holidays: preferences",
+                "subtopics": [
+                    "experiences",
+                    "destinations"
+                ],
+                "vocab_categories": [
+                    "Local area, holiday and travel",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Countries",
+                    "Areas/mountains/seas/places",
+                    "Phrases associated with weather"
+                ]
+            },
+            {
+                "name": "Travel and tourist transactions: travel and accommodation",
+                "subtopics": [
+                    "asking for help and dealing with problems",
+                    "directions",
+                    "eating out",
+                    "shopping"
+                ],
+                "vocab_categories": [
+                    "Local area, holiday and travel",
+                    "Dealing with problems",
+                    "Asking for directions",
+                    "Identity and culture: daily life, food and drink, including eating out",
+                    "Common verbs",
+                    "Numbers"
+                ]
+            },
+            {
+                "name": "Town, region and country: weather",
+                "subtopics": [
+                    "places to see",
+                    "things to do"
+                ],
+                "vocab_categories": [
+                    "Local area, holiday and travel",
+                    "Phrases associated with weather",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Areas/mountains/seas/places"
+                ]
+            }
+        ]
+    },
+    {
+        "theme": "Theme 3: School",
+        "topics": [
+            {
+                "name": "What school is like: school types",
+                "subtopics": [
+                    "school day",
+                    "subjects",
+                    "rules and pressures",
+                    "celebrating success"
+                ],
+                "vocab_categories": [
+                    "School",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Time expressions",
+                    "Times of day"
+                ]
+            },
+            {
+                "name": "School activities: school trips",
+                "subtopics": [
+                    "events and exchanges"
+                ],
+                "vocab_categories": [
+                    "School",
+                    "Local area, holiday and travel",
+                    "Common verbs",
+                    "Time expressions",
+                    "Identity and culture: cultural life",
+                    "International and global dimension: bringing the world together, environmental issues"
+                ]
+            }
+        ]
+    },
+    {
+        "theme": "Theme 4: Future aspirations, study and work",
+        "topics": [
+            {
+                "name": "Using languages beyond the classroom: forming relationships",
+                "subtopics": [
+                    "travel",
+                    "employment"
+                ],
+                "vocab_categories": [
+                    "Future aspirations, study and work",
+                    "Local area, holiday and travel",
+                    "Identity and culture: what my friends and family are like - Words on relations, relationships, personal and physical characteristics",
+                    "Countries",
+                    "Nationalities",
+                    "Language used in dialogues and messages"
+                ]
+            },
+            {
+                "name": "Ambitions: further study",
+                "subtopics": [
+                    "volunteering",
+                    "training"
+                ],
+                "vocab_categories": [
+                    "Future aspirations, study and work",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Time expressions",
+                    "Some useful connecting words",
+                    "Other high-frequency words"
+                ]
+            },
+            {
+                "name": "Work: jobs",
+                "subtopics": [
+                    "careers and professions"
+                ],
+                "vocab_categories": [
+                    "Future aspirations, study and work",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Common adverbs",
+                    "Time expressions",
+                    "Question words"
+                ]
+            }
+        ]
+    },
+    {
+        "theme": "Theme 5: International and global dimension",
+        "topics": [
+            {
+                "name": "Bringing the world together: sports events",
+                "subtopics": [
+                    "music events",
+                    "campaigns and good causes"
+                ],
+                "vocab_categories": [
+                    "International and global dimension: bringing the world together, environmental issues",
+                    "Countries",
+                    "Continents",
+                    "Nationalities",
+                    "Local area, holiday and travel",
+                    "Time expressions"
+                ]
+            },
+            {
+                "name": "Environmental issues: being ‘green’",
+                "subtopics": [
+                    "access to natural resources"
+                ],
+                "vocab_categories": [
+                    "International and global dimension: bringing the world together, environmental issues",
+                    "Common verbs",
+                    "Common adjectives",
+                    "Some useful connecting words",
+                    "Quantities and measures",
+                    "Countries"
+                ]
+            }
+        ]
+    }
+]
